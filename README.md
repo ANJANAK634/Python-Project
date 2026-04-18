@@ -19,35 +19,42 @@ Objectives
 
 Key Insights
 🔁 DO vs BOD Relationship
+
 Strong inverse relationship observed
 Increase in BOD leads to decrease in DO
 Indicates higher pollution levels
 
 ⏳ Temporal Trends
+
 Water quality fluctuates over months/years
 Certain periods show:
 High BOD (pollution load)
 Low DO (oxygen depletion)
 
 ⚠️ Polluted Periods
+
 Identified specific time periods with poor water quality
 Marked by:
 High BOD
 Low DO
 
 📍 Station-wise Analysis
+
 Variation observed across monitoring stations
 Some stations consistently show higher pollution levels
 
 ⚖️ pH Analysis
+
 pH values mostly within acceptable range (6–8.5)
 Indicates chemical stability of water
 
 🚨 Anomalies Detection
+
 Outliers detected in DO and BOD
 Suggest sudden pollution spikes or irregular events
 
 🛠️ Tools & Technologies
+
 Python
 Pandas
 NumPy
@@ -55,6 +62,7 @@ Matplotlib
 Seaborn
 
 📈 Analysis Performed
+
 Data Cleaning & Preprocessing
 Exploratory Data Analysis (EDA)
 Correlation Analysis (Heatmaps)
